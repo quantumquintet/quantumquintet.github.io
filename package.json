@@ -1,0 +1,11 @@
+{
+  "name": "quantum-quintet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Quantum Quintet research group at Shanghai Jiao Tong University",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build-group.cjs",
+    "check": "node scripts/check.mjs"
+  }
+}
